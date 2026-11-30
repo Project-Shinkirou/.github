@@ -27,7 +27,7 @@
 
 ## About Our Adapter Forks / 关于组织内的适配仓库
 
-You will see several engine repositories forked under `Project-Shinkirou` (`rfvp`, `siglus_rs`, `art3m1s-core`, `sena-rs`, `ethornell-rs`, `ReMinori`, `kirikiroid2-web`, `impacto`, `renpy`). Each fork carries a thin **ShinkiEMU C ABI v3 adapter** on a dedicated integration branch while keeping upstream attribution, save formats, licenses, and corresponding-source bundles intact.
+Engine forks keep the ShinkiEMU C ABI v3 adapter on `shinki` and upstream-ready work on `master`. See the [organization charter / 组织宪章](https://github.com/Project-Shinkirou/.github/blob/main/CHARTER.md) for the branch, contribution, and release rules.
 
 ## Join the Community / 参与社区
 
